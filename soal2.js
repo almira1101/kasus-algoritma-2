@@ -7,8 +7,9 @@ console.log("_____________");
 let tahun = Number(prompt("Masukkan tahun: "));
 
 let tahunKabisat;
-if ((tahun % 4 == 0 && tahun % 100 != 0) || tahun % 400 == 0) {
-    tahun = "tahun kabisat"
+if ((tahun % 4 === 0 && tahun % 100 != 0) || tahun % 400 === 0) {
+    tahunKabisat = "tahun kabisat"
 } else {
-    tahun = "bukan tahun kabisat"
+    tahunKabisat = "bukan tahun kabisat"
 }
+console.log(tahunKabisat)
